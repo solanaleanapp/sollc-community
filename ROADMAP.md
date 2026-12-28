@@ -9,12 +9,12 @@ These are engineering targets. Dates, scope and sequencing can change. A complet
 - [x] Publish the [read-only SDK](observer.mjs) and two examples. Run node --test and compare the parent hash for a finalized slot.
 - [x] Document [contributor tasks](CONTRIBUTING.md) with acceptance criteria.
 - [x] Publish [buyback and burn receipts](receipts.json) and the [classification rules](classify.mjs). Recalculate totals with node totals.mjs.
-- [ ] Add offline examples for delayed RPC responses and mismatched response IDs.
+- [x] Test [RPC timeouts and mismatched response IDs](observer.test.mjs) offline. Run `node --test observer.test.mjs`. [#1](https://github.com/solanaleanapp/sollc-community/issues/1)
 
 ## 27 Jan – 25 Feb · Expand reproducible checks
 
-- [ ] Extend the parent check to five links with tests for gaps and broken history.
-- [ ] Publish daily receipt totals that reconcile to the same integer amounts as the full record.
+- [x] Follow [five parent links](history.mjs) with [tests for gaps and broken history](history.test.mjs). Run `node history.mjs`. [#3](https://github.com/solanaleanapp/sollc-community/issues/3)
+- [x] Group [daily receipts](daily.mjs) in UTC and [reconcile each action](daily.test.mjs) with the full record. Run `node daily.mjs`. [#2](https://github.com/solanaleanapp/sollc-community/issues/2)
 - [ ] Pair a Lean tick-boundary example with a failing input and documented expected output.
 
 ## 26 Feb – 27 Mar · Document limits and recovery
