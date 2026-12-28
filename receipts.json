@@ -1,0 +1,1399 @@
+{
+  "network": "Solana mainnet-beta",
+  "mint": "5DGb741ZswU4yYHYw6DU68Mu82qksgxgu4UbdcbSoLLC",
+  "owner": "HsUbprhaEL47WN2Lvx84XXqeeWt3C5R9oPKETrsNdSdV",
+  "account": "HxHLhQTukPtbawWpcNL5kb7Fw9LD2NF1cfDq4TKj55DV",
+  "decimals": 6,
+  "firstSlot": 484362387,
+  "lastSlot": 486699983,
+  "inspected": 487,
+  "failed": 86,
+  "rows": [
+    {
+      "utc": "2026-12-27T18:39:58.000Z",
+      "slot": 486699983,
+      "action": "Buyback",
+      "amountRaw": "355551948758",
+      "signature": "3zPoMfqiB6HNnR2nJV1Tdzun7fKByUJ9zoxFKvs4jFA8xWvSeDSgN8KPvnkCQvBPuyosdboQjf3ZJaWX7bixshPK"
+    },
+    {
+      "utc": "2026-12-27T18:39:54.000Z",
+      "slot": 486699965,
+      "action": "Buyback",
+      "amountRaw": "1762861949367",
+      "signature": "2kQBaHMXffzXNm9GXCM1mweyMm4sKvGrQiSkbAB353Z6Zw1MgtPnSyWRDXaSAZCh9Y8pgfbdGgvVE8R7UFnv4is1"
+    },
+    {
+      "utc": "2026-12-27T18:39:50.000Z",
+      "slot": 486699949,
+      "action": "Buyback",
+      "amountRaw": "7082971429412",
+      "signature": "24sifcRBhSJRWxaMvm3v3ThnoNdWrP9xuB6qP8PLAkmx7nqEjcLaU6284K8st1Tj66dhWbgtWYuez9PCpcF68CmM"
+    },
+    {
+      "utc": "2026-12-23T21:16:10.000Z",
+      "slot": 485145176,
+      "action": "Buyback",
+      "amountRaw": "39575606753",
+      "signature": "2f6W5nQgVxvX2jcBP4eEN1CJuDWPBzSCvDLhprA1PgfkUgCEzPodDiwWR4n7FkgVphQp2cUXUctbyC9hxz3RXXxm"
+    },
+    {
+      "utc": "2026-12-23T21:16:06.000Z",
+      "slot": 485145157,
+      "action": "Buyback",
+      "amountRaw": "151271136250",
+      "signature": "3HEFLZnsbT16KAYGdciA6WHgTeXGo3jLzLEk7XuDH16yDz6XEXP8PrbXKgjFbPvXqXkjbRNce44p64Se3thWZCbw"
+    },
+    {
+      "utc": "2026-12-23T21:16:03.000Z",
+      "slot": 485145140,
+      "action": "Buyback",
+      "amountRaw": "291408883406",
+      "signature": "2P1penXpb2edWK91iADFQsNcpPpnM3BCAKtZAsdZjzrbaY4xS4dWasTA4pobCXZRisyf63oGXzSkd1pH2RpeYwws"
+    },
+    {
+      "utc": "2026-12-23T18:23:23.000Z",
+      "slot": 485097220,
+      "action": "Buyback",
+      "amountRaw": "80905208895",
+      "signature": "4NeVEvXdh3Pq2m4NwaghBimLWYcrGM8ce5FWTFAYy2Qu5T4t4nqXyRsiWeEzmj8zFbPeEVpsSBAJemFFJKTUVtx"
+    },
+    {
+      "utc": "2026-12-23T18:23:20.000Z",
+      "slot": 485097205,
+      "action": "Buyback",
+      "amountRaw": "22339839328",
+      "signature": "5WtJzPU32fXGwZLRtgNUNW9vXp3tA8mrvZnTUyrLJXHz9n8f2qRunJHVXTBL9Ts6DJyxcPphKSVxcHna7xGu9Een"
+    },
+    {
+      "utc": "2026-12-23T18:17:56.000Z",
+      "slot": 485095696,
+      "action": "Buyback",
+      "amountRaw": "70953008421",
+      "signature": "62bkjmxLuJpzGFj5wUeLsZtmUZmh57nv9kpwgeB7sCJjs7nfGFCqaRSS7DsTbo28wReR8tinhFM1sKwvMGiVmKoU"
+    },
+    {
+      "utc": "2026-12-23T18:00:44.000Z",
+      "slot": 485090919,
+      "action": "Buyback",
+      "amountRaw": "59703514319",
+      "signature": "5SE4LyaYgCAzWVrubQ7mJsPptsEcejotWQ7LbGZEPYsF7FZt33mATJV7LFHpgDHTd8Y6twps4jhM8YhBtBrB22sm"
+    },
+    {
+      "utc": "2026-12-23T18:00:41.000Z",
+      "slot": 485090906,
+      "action": "Buyback",
+      "amountRaw": "17375742028",
+      "signature": "3JaikdzX6xUv6hDM9GgVrvrjAmGXc9ANxkRbdtQu8JFtiYVGjiaRozYf1Ui7G6sGpV412Wz9ui2vDBeogPVGi91L"
+    },
+    {
+      "utc": "2026-12-23T17:54:16.000Z",
+      "slot": 485089130,
+      "action": "Buyback",
+      "amountRaw": "61198942163",
+      "signature": "2Ksqwm6i6NwAaZ57LdKS65tF3owgGPqjQmMXwbaWBa9oE7oFczpVzyo5VeTZDSb27ugKoSh3CVXoNyfpECE13fzR"
+    },
+    {
+      "utc": "2026-12-23T17:50:30.000Z",
+      "slot": 485088081,
+      "action": "Burn",
+      "amountRaw": "4726387581383",
+      "signature": "2o4s62dtfd9VcWsD6sYeev3GVU6whjfTwnzbbS6GpK6x7kRiVALQuWvqjeftxBDT2e7EQ9BM7u3SZP1mSGBGAJfi"
+    },
+    {
+      "utc": "2026-12-23T17:44:46.000Z",
+      "slot": 485086486,
+      "action": "Buyback",
+      "amountRaw": "43959855923",
+      "signature": "4LjzGyriE2jvn6HzP43BfwawZ8FberBjfoRSrE5NVv4wKSFg9uLNp3Qsie3qUkYnWLsA6RJaRrgLJ1jURRuTjUr"
+    },
+    {
+      "utc": "2026-12-23T17:44:44.000Z",
+      "slot": 485086476,
+      "action": "Buyback",
+      "amountRaw": "157456438685",
+      "signature": "3pDY21ji3std1JfWehoaAaC773TeYov5VBEEgdw53XhPat9uVDKPBJBWfdkND7aBrmttQhzEnbHbhhQQAjdFx8A8"
+    },
+    {
+      "utc": "2026-12-23T17:44:42.000Z",
+      "slot": 485086470,
+      "action": "Buyback",
+      "amountRaw": "10337846762",
+      "signature": "3TVoArXXKxfHQ1UfHm7qmKbCCifJyN5vwDgmXHhPd5CEMMUgkCi9Bx1ikpGbPpobCWGZ7Bgg9VRFd867ZFkXscJw"
+    },
+    {
+      "utc": "2026-12-23T17:29:06.000Z",
+      "slot": 485082152,
+      "action": "Buyback",
+      "amountRaw": "54599010199",
+      "signature": "5PPoNoMbXhz2yPmzRWGW3vo4uWER6wjHk1RvYq1Pd1tJRNRepPEkyM4oZ4vKo6qpjRgAQ1iTvJb2iPTkkdX85C1s"
+    },
+    {
+      "utc": "2026-12-23T17:29:02.000Z",
+      "slot": 485082131,
+      "action": "Buyback",
+      "amountRaw": "26873840619",
+      "signature": "jP5XwX8wmLwVkVBzPQPdSJTExHQ9G96E7nxTQfvww3av9A9DqmVsMh4UwdkKK1UqwMhyJeuSehYfydJPBL6kh5X"
+    },
+    {
+      "utc": "2026-12-23T17:22:05.000Z",
+      "slot": 485080212,
+      "action": "Buyback",
+      "amountRaw": "125477349886",
+      "signature": "44sXEha1yoUQrU1K7VSAhetZbTkeZNF85aN419yApxRvrMwMiei2FNXNDPi1SerGCe2htY8zon7sgiehwtvabMTQ"
+    },
+    {
+      "utc": "2026-12-23T17:22:00.000Z",
+      "slot": 485080193,
+      "action": "Buyback",
+      "amountRaw": "441808226748",
+      "signature": "5FWYtQrmRmvsLECbVwRkmwNko25xywKYm8g8K6XaMojR1CMoF81qUpFA7xKKwdh7JEJXqPkeiiDXaQ8JtkfXgLA"
+    },
+    {
+      "utc": "2026-12-23T16:49:17.000Z",
+      "slot": 485071133,
+      "action": "Buyback",
+      "amountRaw": "41253632484",
+      "signature": "5EDFpVsroZ26jhJNQ2DBKhESdDvEBTqbvCgsFnXg7ApvQaafwpK7hXf7x28gH12jRW3EcYeCipmKsiEkieQ4WdYV"
+    },
+    {
+      "utc": "2026-12-23T16:49:13.000Z",
+      "slot": 485071114,
+      "action": "Buyback",
+      "amountRaw": "186721911348",
+      "signature": "58UwdAQFEsPe6B4GgjZwzXiGhGQcXG4ijqfyfiAH5ydkxtWNP4Bzm3d193awdeitxCowfgnoTBneVMjLAMrBE4yX"
+    },
+    {
+      "utc": "2026-12-23T16:49:11.000Z",
+      "slot": 485071106,
+      "action": "Buyback",
+      "amountRaw": "672042479334",
+      "signature": "2ZqXbUNnCF1mXRozkMJUPBf9tkDdUyqej5ps3NGuWg83so3wV38NqMiUEd21MDLNK5N3JNLJ6sEp25RmfXRqzYFM"
+    },
+    {
+      "utc": "2026-12-23T16:49:08.000Z",
+      "slot": 485071091,
+      "action": "Buyback",
+      "amountRaw": "3605738889",
+      "signature": "56J6Ls2bobXe1LyY6mMrePksH7XKa8pqGRfeR5Misr1Bhcqdoaae8eQ5CSJwzSTzfmvkcPv2sctu7LKUmvYFMDHY"
+    },
+    {
+      "utc": "2026-12-23T14:54:46.000Z",
+      "slot": 485039316,
+      "action": "Buyback",
+      "amountRaw": "14515419614",
+      "signature": "4wBYJ5BTRhHTboTxjeitkjY4k8NxzaxsMQt742LrZGkwn3bb8qmFDt4sFtsUJkv2Zj4E5joybroVqJ5SjXgR7M9M"
+    },
+    {
+      "utc": "2026-12-23T14:54:44.000Z",
+      "slot": 485039304,
+      "action": "Buyback",
+      "amountRaw": "55468290778",
+      "signature": "3fCw11snRf9yFgQz797ABrenyQZSKRufpY4MFgJaaQZva1E2C5JzV6NP7rD772dapEQEjzcDoqvEcM3cynrBiPEV"
+    },
+    {
+      "utc": "2026-12-23T14:54:39.000Z",
+      "slot": 485039282,
+      "action": "Buyback",
+      "amountRaw": "207978373552",
+      "signature": "4mXfh8XW1DCWk9HVYmiRa71uURncLrB18cE3ozPCsNAfRnNkH6Anq2zAH962cCxgXLcaV6aon4cvbdJEHQAVUsRr"
+    },
+    {
+      "utc": "2026-12-23T14:54:32.000Z",
+      "slot": 485039251,
+      "action": "Buyback",
+      "amountRaw": "783414954363",
+      "signature": "3GaEJqHYCBX9FzNkVLoahX59Tduzf3G4xfPpVbrTrmD1nUotNR3sM1meVxApWPESBTaaX3Jg4aNx44ABE8k1XaCS"
+    },
+    {
+      "utc": "2026-12-23T11:21:35.000Z",
+      "slot": 484980217,
+      "action": "Buyback",
+      "amountRaw": "38239668267",
+      "signature": "5DEZn13kgJt5MLbGqBjJCTqD74BmwvvRkmTcsUYkXNsdEkUXQYHqqooTEWYcuMBDhCqwxdqEvo7kqJoDhqyPcPTx"
+    },
+    {
+      "utc": "2026-12-23T11:21:29.000Z",
+      "slot": 484980188,
+      "action": "Buyback",
+      "amountRaw": "3682291366",
+      "signature": "31ogafkw65Y1enpqp8wUyP9guBgz94eoNjicFr1c9YVdHu4GjqVg85nET3ci2uZt3CH39aGPG9w5gqNiySJ7wZ9"
+    },
+    {
+      "utc": "2026-12-23T10:50:42.000Z",
+      "slot": 484971640,
+      "action": "Buyback",
+      "amountRaw": "19631672974",
+      "signature": "3PBT9tF7VhEBXsiMsvkPnG4KHJEpuSvGtE3eFVe6yCak779487GjXNJM7ksAwkGwQazN9XQoNHXj941kcgesfBUP"
+    },
+    {
+      "utc": "2026-12-23T10:50:39.000Z",
+      "slot": 484971626,
+      "action": "Buyback",
+      "amountRaw": "70460840661",
+      "signature": "4zSiiSWdzc87yZFpuSeKY19Ndf4BiJ6ScUvwHqX7daaxZMFnckfGzCFhB8292n7ohrKF5B7yBHATeyVmgmno3PhL"
+    },
+    {
+      "utc": "2026-12-23T10:35:23.000Z",
+      "slot": 484967387,
+      "action": "Buyback",
+      "amountRaw": "28993672387",
+      "signature": "2v3FkZfRxwstuKfAgeLPGRDhrRM7JWrannQKv8MC8anmVQJuJuF85BYi68WabfcpY6vn8nb5tmsttXCtJkqQD1o7"
+    },
+    {
+      "utc": "2026-12-23T10:35:17.000Z",
+      "slot": 484967361,
+      "action": "Buyback",
+      "amountRaw": "143129443107",
+      "signature": "XL5BupgBeTTdgeuUQ3PxD95g9CovagzjKPQvfiUuv1oXxVVhmW3zaYguxZds3vNqj52bXVGN2CsskVdzB1joHkz"
+    },
+    {
+      "utc": "2026-12-23T10:35:11.000Z",
+      "slot": 484967333,
+      "action": "Buyback",
+      "amountRaw": "504353377726",
+      "signature": "29odhFdbWXqjo22RDyeLf9gnfQLMJGW4vo3WddXprN1nSNweS5EaMpK7y2Aou7JYTHT9YXuAEmHbpgWNwfamwMDu"
+    },
+    {
+      "utc": "2026-12-23T07:20:23.000Z",
+      "slot": 484913242,
+      "action": "Buyback",
+      "amountRaw": "53789273407",
+      "signature": "3Z9XghsD4R9BZLm7MiGQftAdLVeoa2EzWpXFSY2LBatbJQn1TXu13BsyBx9aKqWMXfkJciJnvNnJ9KKw6atTj4tw"
+    },
+    {
+      "utc": "2026-12-23T07:20:04.000Z",
+      "slot": 484913155,
+      "action": "Buyback",
+      "amountRaw": "204585455635",
+      "signature": "2R8Re5SXddGqGxm88Vu9q9mn9zrpHnpUAtgtqjYXRKQfpJjQxWf8uXsTNDSfzAqofXEcBxPHT6GiehxzykAYhjb"
+    },
+    {
+      "utc": "2026-12-23T05:35:55.000Z",
+      "slot": 484884250,
+      "action": "Buyback",
+      "amountRaw": "25973295002",
+      "signature": "657yaeYz1ZWnnbvWd8ocbrAYmhjYB5m3xhqHEioGxdbkek4AbKQ8KXdRHPaPtSEtZYhMxhnMfYJsged3YTwyrQJ8"
+    },
+    {
+      "utc": "2026-12-23T05:35:52.000Z",
+      "slot": 484884238,
+      "action": "Buyback",
+      "amountRaw": "97589176095",
+      "signature": "5TNs1a9Jb6G5J6nnwNfcKXQ8mJJoazemdmqHjo9yMfy2tkFSR51v3WaKmgBKHtDo5uVPh2oXfspyzKYZUxQBXqBF"
+    },
+    {
+      "utc": "2026-12-23T05:00:40.000Z",
+      "slot": 484874477,
+      "action": "Buyback",
+      "amountRaw": "25841357097",
+      "signature": "4FCSqH253DA58batsrTKzdfxjR2RVsp1W5DRV5zpYqMW5UfZ9RXJQFLqsktFNytoEeaSTq4BxHZcD3dPZBpro19T"
+    },
+    {
+      "utc": "2026-12-23T05:00:37.000Z",
+      "slot": 484874464,
+      "action": "Buyback",
+      "amountRaw": "11817946998",
+      "signature": "4kvxPA7TLpE4cav8NTx7gixaBx5cnaEAwXRr6FRjPqdTBKSw59mzf4hHR21wzbKUBPEAYtQrLYU5fAA2TXH7YQzr"
+    },
+    {
+      "utc": "2026-12-23T04:37:13.000Z",
+      "slot": 484867974,
+      "action": "Buyback",
+      "amountRaw": "44273822627",
+      "signature": "2QkgiMAwSXN1gZmi5b1Z15LMUS7G41wUpsbVjPfku5yNo7qmwD8qAAH8kDxmP1A6oKbWD5BderME749BhZnipQfb"
+    },
+    {
+      "utc": "2026-12-23T04:37:08.000Z",
+      "slot": 484867953,
+      "action": "Buyback",
+      "amountRaw": "168162159258",
+      "signature": "3mybgkMjWAwkhsz3C5Hp5o1CgKiJ653Jb8H8QPAfVn4mipyzoarXJVNP8bQd1SfP6DCY6wGRBz9aU4nJ9osj1aqc"
+    },
+    {
+      "utc": "2026-12-23T04:37:06.000Z",
+      "slot": 484867941,
+      "action": "Buyback",
+      "amountRaw": "3854027440",
+      "signature": "TUXCyyohsGTpWSbXgfNHRkQD9nWaKFqwkS3oDZdVaB5BeLbEPfiuf5ss3PouBthe2fmMESSq9ZfGfteJEVCiq9R"
+    },
+    {
+      "utc": "2026-12-23T04:31:42.000Z",
+      "slot": 484866445,
+      "action": "Buyback",
+      "amountRaw": "16373362509",
+      "signature": "2U6BrLCBu8yxvo6dmyx3mw2W1xMai51uQM2ofP39DzKBBCXCbWXfR7pnYEaxCHPZ4bLAErW3m8Y7de3kuUSRts68"
+    },
+    {
+      "utc": "2026-12-23T04:09:54.000Z",
+      "slot": 484860386,
+      "action": "Buyback",
+      "amountRaw": "6878049245",
+      "signature": "2Q153Kp83exiR3rcQDsqVzA23UFuBQ42mRT9i88MmexovLkxQK6QRRUB7gTA8w2utep89F7RNTQsNQRxz63xCw2K"
+    },
+    {
+      "utc": "2026-12-23T04:09:51.000Z",
+      "slot": 484860372,
+      "action": "Buyback",
+      "amountRaw": "61904220233",
+      "signature": "3mYARKXhELZQ47zj4YjdgkegwvWp342mAV5udQCPGu4wvxQrym6PuiAEw9BVUuSPYaEBAUzG7DuqBPAjHunxaRga"
+    },
+    {
+      "utc": "2026-12-23T04:09:49.000Z",
+      "slot": 484860362,
+      "action": "Buyback",
+      "amountRaw": "12750845401",
+      "signature": "yKBDQWeY2r5MbuE3HypxaMxQHsAiShRKEqkpKTgfSj7Ve38F9z4GttKYLeVu7WzoZU7mDo3EifjWQ4SoRWVr9e4"
+    },
+    {
+      "utc": "2026-12-23T03:39:18.000Z",
+      "slot": 484851915,
+      "action": "Buyback",
+      "amountRaw": "48612670905",
+      "signature": "3Kc9LAL4pU26rHn5Y8g5nAgUfpkVtH72g2XHKuQUpFpXsGst5sP6jCYzHuzQPZAiyTLm87YwHYdkkW4gJphVSDZm"
+    },
+    {
+      "utc": "2026-12-23T03:39:16.000Z",
+      "slot": 484851905,
+      "action": "Buyback",
+      "amountRaw": "11826775961",
+      "signature": "5m8ujjqgyuDrjuWP14ib1xezC159bRSMgimG9gXdFYHP73hvLt7YmXK9vXi1fJhg3YCAuvkNCF3ojRFwQtzzhSbc"
+    },
+    {
+      "utc": "2026-12-23T03:28:11.000Z",
+      "slot": 484848859,
+      "action": "Buyback",
+      "amountRaw": "55982021270",
+      "signature": "Wjs6jTKAWtozZkPYa92pRgFAbupnmADhpSmsMGEmwAxU7kgVd7U6onYf3E6Qx1bocDzB1bpb4sLq2gQ2vjznwuG"
+    },
+    {
+      "utc": "2026-12-23T03:28:09.000Z",
+      "slot": 484848848,
+      "action": "Buyback",
+      "amountRaw": "199755090523",
+      "signature": "4sQbWDrbCAUXcbrKYFzd6sWenCqLeRAiHQk5wsuCwix4WbDd3gkakXQ7h5VPn6r7bZhT3be2WLqe2XQra1y18qxv"
+    },
+    {
+      "utc": "2026-12-23T03:28:04.000Z",
+      "slot": 484848828,
+      "action": "Buyback",
+      "amountRaw": "6485411468",
+      "signature": "5VTWDNPdy5rxPP3YiRRGoZecoLceYaCVzegKeUbXotSV8CwuhrTiaNqfWJRTHMRX3Cp63FAiGr9TFaTBH8F8fWPY"
+    },
+    {
+      "utc": "2026-12-23T03:26:30.000Z",
+      "slot": 484848396,
+      "action": "Buyback",
+      "amountRaw": "26679032813",
+      "signature": "2zceTUA9r9HAtH7xufNkt8eo4RLfpTdJuGV3Z8tdTBaT59qmjsm8aTqQ2GYe2oTTwxiEWkPNfw8phV2hNbhaqYmZ"
+    },
+    {
+      "utc": "2026-12-23T03:26:28.000Z",
+      "slot": 484848386,
+      "action": "Buyback",
+      "amountRaw": "9249251824",
+      "signature": "4E5zZeY1wdsL93GEcq7pn1igaaipraBdtdHMDNqTYgMq7Qx48W7zMrWoWZzdYJcK8H2Ffab1buAbbtKHTFqVcKbQ"
+    },
+    {
+      "utc": "2026-12-23T03:24:07.000Z",
+      "slot": 484847746,
+      "action": "Burn",
+      "amountRaw": "17715486288818",
+      "signature": "3F8R7wv7DjwEEBhxaQeqhykmxSXVaYpta8mCYSL1cuRf7vRUHK3FNRTdx19kVvgvSc9snAU3BdyorbHCxzWyM3Q6"
+    },
+    {
+      "utc": "2026-12-23T03:23:49.000Z",
+      "slot": 484847663,
+      "action": "Buyback",
+      "amountRaw": "36997142076",
+      "signature": "47p39W6Fjaq12qqKWfDYNjc6AsdNiJootrwkhmygTFbxA5af3uRmUP3BGE86G3Z13SUe8AuucHT6eptPR6uSg18G"
+    },
+    {
+      "utc": "2026-12-23T03:16:55.000Z",
+      "slot": 484845751,
+      "action": "Buyback",
+      "amountRaw": "42715006349",
+      "signature": "3bvbpaarmNbfrZphPdD6zxzL7kZDvD9VVFv5AJTkzybYUpm5q2R2KP1MNXGqgrVR6CeyymDq2VwVQ7hNytbfBfbA"
+    },
+    {
+      "utc": "2026-12-23T03:16:54.000Z",
+      "slot": 484845744,
+      "action": "Buyback",
+      "amountRaw": "149786869830",
+      "signature": "3EWV19M5UX69y1AhvqBan5DRJxMpRBnkjRSrRYL7M9nbaKZdjPGMpgmxHwRGm5Wkcm7Tz2sGPpSGUMXs6cfeJy1w"
+    },
+    {
+      "utc": "2026-12-23T03:16:52.000Z",
+      "slot": 484845737,
+      "action": "Buyback",
+      "amountRaw": "955945069",
+      "signature": "5q2vimUtwcyqxuXZ7qXWBBsD2ZHrDsgBWuWQsbtDXftZzTLx4a7T2DP5FSAX3i4BDWCbk4osUHDsivNif9h1AKTv"
+    },
+    {
+      "utc": "2026-12-23T03:12:53.000Z",
+      "slot": 484844618,
+      "action": "Buyback",
+      "amountRaw": "5592011738",
+      "signature": "5hwyB3Cc764AbYMGJuX57BmDfxgyzN8Eo6E9VCezNVMhamDESEgY3RG9rzHZifXgRCdrp1GKJnYykvp7BwSWbPS7"
+    },
+    {
+      "utc": "2026-12-23T03:12:45.000Z",
+      "slot": 484844581,
+      "action": "Buyback",
+      "amountRaw": "41440317071",
+      "signature": "3bUEfmgzfww7GEmqC75AyhTAfaPhTfoSwirq8rKDDF5AocnsvtpNHshrDyQZsvwRSgXV8uyUEXtMExbaHYMCcZKA"
+    },
+    {
+      "utc": "2026-12-23T03:12:42.000Z",
+      "slot": 484844570,
+      "action": "Buyback",
+      "amountRaw": "5417562399",
+      "signature": "5hekMCvCi5DLYAdLCPyzMs5ZvhiMaCL2EWiRQeFJGL9ELESLM4PPPrpSecyY7Zsyhft9xoRbmF8VdFA1GkXL1c9c"
+    },
+    {
+      "utc": "2026-12-23T03:00:11.000Z",
+      "slot": 484841094,
+      "action": "Buyback",
+      "amountRaw": "28946290697",
+      "signature": "3UxDG8HfHSPvv4AW3154haYgpudTaqa4mofAZggbMM3aCFi5xfhHFW9WhTXXEqNW1egCBFBy9aXxzLn8MCovfyQo"
+    },
+    {
+      "utc": "2026-12-23T03:00:08.000Z",
+      "slot": 484841082,
+      "action": "Buyback",
+      "amountRaw": "111403561748",
+      "signature": "5SsPjHVVFB8jBLS5xT1sAqdSWaB6t6hc4QteuAvz2q1apRKuJ2bFprJpxnQn4Pi4hCmSwDyna8U7eWD1WHPHmKiK"
+    },
+    {
+      "utc": "2026-12-23T03:00:06.000Z",
+      "slot": 484841071,
+      "action": "Buyback",
+      "amountRaw": "1902529429",
+      "signature": "yxWfJS6tay61YM9dH4GcXe8EsdZVbDGyab3MinpQgJ3dbRRMLBvztryGr4hhdzViZELLVx3mXvrh1WJjMugDCfL"
+    },
+    {
+      "utc": "2026-12-23T02:43:16.000Z",
+      "slot": 484836404,
+      "action": "Buyback",
+      "amountRaw": "11638884397",
+      "signature": "4FqYfSw6jXdvXk7RTUMnGZUixtmdCN2LvzRn4kcKeAx1qhLADx3ZPuXrEUWfkbkpeTMnW45rRDSKKuBFCECCExTL"
+    },
+    {
+      "utc": "2026-12-23T02:43:13.000Z",
+      "slot": 484836392,
+      "action": "Buyback",
+      "amountRaw": "418161897",
+      "signature": "2uEK2T4ER6N4Qy5aGi1LVzwV1WM1rUn6CFvaYttKS9aPDh3bN3j2ak91VRJrnPu1jmoyCQVXV5ADhdidqH91Le4k"
+    },
+    {
+      "utc": "2026-12-23T02:38:50.000Z",
+      "slot": 484835174,
+      "action": "Buyback",
+      "amountRaw": "4135754880",
+      "signature": "3xgTPxSN2eQqWxJCsV38PaH5EqoKgRGz4xw1MtLyDCJgVLqYiLBSJzt7HYHATQgM9Ly7gEjy4RbpC9FaWWw9a6KN"
+    },
+    {
+      "utc": "2026-12-23T02:38:47.000Z",
+      "slot": 484835162,
+      "action": "Buyback",
+      "amountRaw": "20732936705",
+      "signature": "4uf3CphpiEaJX1HNY7kUBbf6HEmpDTmi61248yWnts3SDFAmwpVhdXo8Hi9TfNAdcBoprEpGJvii8U66D72TvDQN"
+    },
+    {
+      "utc": "2026-12-23T02:38:45.000Z",
+      "slot": 484835150,
+      "action": "Buyback",
+      "amountRaw": "73786182002",
+      "signature": "13AfZVD1buq5hkqSWwcLSWxL7FeqwjEhCaNKKEkmLYKQjR3AzfobBbydUfNmbqVF6oYRwEWaKyyYFQkULd9MbJ6"
+    },
+    {
+      "utc": "2026-12-23T02:38:43.000Z",
+      "slot": 484835139,
+      "action": "Buyback",
+      "amountRaw": "9700217709",
+      "signature": "4vffPe9vuAuK3vN4hZCFjpDs4CUHN5s5rofKZnrYrxbbzPpGWsK1nXPvcwNtRTKAwpTjEhepaEMNivxfNvCZtLpU"
+    },
+    {
+      "utc": "2026-12-23T02:28:57.000Z",
+      "slot": 484832421,
+      "action": "Buyback",
+      "amountRaw": "50487939127",
+      "signature": "4fgWhC895xsNBRRiMYsMWrYHRpqgn65A43wowU1VCPr37nZpR2LpNyd3jRJ5krEkTvJ1NLRt1x9eJzbinWw3P4oV"
+    },
+    {
+      "utc": "2026-12-23T02:28:54.000Z",
+      "slot": 484832408,
+      "action": "Buyback",
+      "amountRaw": "178185278154",
+      "signature": "22hoA4vzSNKumMGu4sopyuHBErcycx5sNSGWFdi18tpq8mqWDeArCKRojAvVRYs1E8NSaG4Lh686LfZrzZAfxXCx"
+    },
+    {
+      "utc": "2026-12-23T02:25:04.000Z",
+      "slot": 484831356,
+      "action": "Buyback",
+      "amountRaw": "34385083984",
+      "signature": "3PjVBEhj2rLFGyty7v6QtCpaJneDEZsaeu8Uh3ujhBkK5uPnDX5e1eVhDAwaXSBLv1iKZPCytdTJkwNdhCDwwdq6"
+    },
+    {
+      "utc": "2026-12-23T02:25:00.000Z",
+      "slot": 484831334,
+      "action": "Buyback",
+      "amountRaw": "170459472255",
+      "signature": "5tHkhfprACmekbq4Me8Yni7XTdd5ZvE27xu1Y87UvLkZJpvAfaBFGiPGqB79qsrhgCB25UsjLSvQDY7yLWyYbpR4"
+    },
+    {
+      "utc": "2026-12-23T02:24:58.000Z",
+      "slot": 484831324,
+      "action": "Buyback",
+      "amountRaw": "605356489040",
+      "signature": "219VkGDDhpWgWLC2UxARkHcwJ6kqWWWaay2NNBpoB3SPSWMZnino4oJ8TyWGMjs8rdPt584mjd1XBhDJNB9TbpGT"
+    },
+    {
+      "utc": "2026-12-23T02:21:55.000Z",
+      "slot": 484830486,
+      "action": "Buyback",
+      "amountRaw": "37374797117",
+      "signature": "5EgGBC3gz5pv9pewngrCv6PV5DPyewWbKxPNuMyJ1BuirbMEmemF33zWQpXGiCKYyh7KNGAbqFpFYi8w4mvK9VYC"
+    },
+    {
+      "utc": "2026-12-23T02:21:51.000Z",
+      "slot": 484830466,
+      "action": "Buyback",
+      "amountRaw": "141610922628",
+      "signature": "4QrwUdk5rciXux44kWfiKtDrgnXJDm69Ngs2MEumXBdYKNgLnh39Cu6CXsZxifkeeGRx7HG9czRsbY4PQ9ed8G9Z"
+    },
+    {
+      "utc": "2026-12-23T02:21:48.000Z",
+      "slot": 484830453,
+      "action": "Buyback",
+      "amountRaw": "531977697513",
+      "signature": "AAHAfhVEYzRSjzC6R48WjzMrM1VFdPEfU5GkHze7wh5cBRSBmE8qJ7yMozhuFGAHcSQxKmnvPvvt61ARnLMyD1x"
+    },
+    {
+      "utc": "2026-12-23T02:21:45.000Z",
+      "slot": 484830440,
+      "action": "Buyback",
+      "amountRaw": "14037277314",
+      "signature": "12A86rRRMLMUViEyoFPt4ZjeVXyepSUhwXmnj4auEoX7ZiPcBSpdv3Jc8xb2sQhkY2gfbGQNXuLkMPSYSYcK3a4g"
+    },
+    {
+      "utc": "2026-12-23T01:49:13.000Z",
+      "slot": 484821408,
+      "action": "Buyback",
+      "amountRaw": "49362458189",
+      "signature": "puvqMp3ormoaE1ComULyQnoHyWmcGfgEiMNvwcZ6aWBnhWU7j4hGfk7H4UPDjpvjZR59wfgRbwPqEDTq3DzobxC"
+    },
+    {
+      "utc": "2026-12-23T01:49:07.000Z",
+      "slot": 484821381,
+      "action": "Buyback",
+      "amountRaw": "189191915227",
+      "signature": "5wRQBcfH1uzi83hFfBHuR8BQspAewgrvUPnYkqLfZztBSmeTFHM1TdiGCCSA6ju4KZqrTzSYFRycDYtPZfACfLf6"
+    },
+    {
+      "utc": "2026-12-23T01:26:30.000Z",
+      "slot": 484815137,
+      "action": "Buyback",
+      "amountRaw": "36835096585",
+      "signature": "2k51ecQqRh9KFpRmBWcZFxXPSsx6ff4jjGREg4yJKLWin9WJg9uAkjizDkafvuvKWe57ggfQExpPnuHGeDzwTkBd"
+    },
+    {
+      "utc": "2026-12-23T01:26:29.000Z",
+      "slot": 484815133,
+      "action": "Buyback",
+      "amountRaw": "34513752315",
+      "signature": "5piBtrHiHkGkQs2NbbzyCiB1kaPJwrxE4GJbfr2rAfdP89Cf1dGHexKxFWmsKhM3LpXwoaExCyWCzJ2LVGj4SQ47"
+    },
+    {
+      "utc": "2026-12-23T01:26:25.000Z",
+      "slot": 484815113,
+      "action": "Buyback",
+      "amountRaw": "129835613724",
+      "signature": "4gqE2FCGJpyneApqrr588NcNBYc6AFdwzDQx2SrZMeyEzbfsWYrEGAXBWaX2JAwp9oLVCKPjESaUi9iBBjw73BtW"
+    },
+    {
+      "utc": "2026-12-23T01:00:17.000Z",
+      "slot": 484807904,
+      "action": "Buyback",
+      "amountRaw": "17218629788",
+      "signature": "5ymhzwx3aXA4xGZjfbUiJwnkbVoVQTKmgnmBJSzMewtf1vDckpvhRUciXpSP6TFtga4aMBZDqFkPcgGVQzjqRkw7"
+    },
+    {
+      "utc": "2026-12-23T01:00:14.000Z",
+      "slot": 484807892,
+      "action": "Buyback",
+      "amountRaw": "62442515622",
+      "signature": "2DoDyZEU3QAmRgBgSy11XFtv4ni4yJYKcnnzqymugqmuUygPxoa5JC9m3ekXmkm1CKC3ry7p2MMvpeuUrGpNvKrq"
+    },
+    {
+      "utc": "2026-12-23T01:00:12.000Z",
+      "slot": 484807878,
+      "action": "Buyback",
+      "amountRaw": "5196037310",
+      "signature": "3whE824RdDTLxG2rmHhRmh9uffD7DCG64Qkhcv4FERkD2vA2dvmaf13XUJugSZj47qhAxsU6RAqdjyy2Q5CUFCw4"
+    },
+    {
+      "utc": "2026-12-23T00:57:28.000Z",
+      "slot": 484807132,
+      "action": "Buyback",
+      "amountRaw": "29425290372",
+      "signature": "2wQAjmcNBYLiHE5ge78PK4y4quaYCKxdQPTrXjoXbDz6NmUsXeKKk4Y6k4oQjtQciBjniSsPnF15fUEHq93kz4bB"
+    },
+    {
+      "utc": "2026-12-23T00:57:26.000Z",
+      "slot": 484807121,
+      "action": "Buyback",
+      "amountRaw": "103488576480",
+      "signature": "59YvitWJfxLGAmEnD45QkeLwtmkuMYRK5ZrcRypCSNbLRzYmx4xXnTmuvr6iP9fS9oJHayMxY2qZu9qdc9tCMVbm"
+    },
+    {
+      "utc": "2026-12-23T00:57:20.000Z",
+      "slot": 484807097,
+      "action": "Buyback",
+      "amountRaw": "389499832219",
+      "signature": "3vQDL8pQPw7pXn3bcLZknFYsCyhZAuZy5S7sZpX9NmgMzr2KyjbxY3T3f7rJa5V7GxDpNS7VaNPxsYpnjhCcXaxi"
+    },
+    {
+      "utc": "2026-12-23T00:22:14.000Z",
+      "slot": 484797379,
+      "action": "Buyback",
+      "amountRaw": "103555575302",
+      "signature": "47cKtRfEkyq1Go9sf7uyBqM8dAE3Yec6mYyL8jM4GMHvfw8RtEPeqGSfEEP2S8EyCbvpVczBpSEavHyC7hXJdsRb"
+    },
+    {
+      "utc": "2026-12-23T00:22:11.000Z",
+      "slot": 484797366,
+      "action": "Buyback",
+      "amountRaw": "391649695015",
+      "signature": "48n1LyEZZgATZDbmv8DAX5NdCwSaLsme29xXKjn54xYPMeJvWxjMCuoXbEYfHE7GA2ijBC8BRfYbAFri8a6qKjoA"
+    },
+    {
+      "utc": "2026-12-23T00:22:05.000Z",
+      "slot": 484797339,
+      "action": "Buyback",
+      "amountRaw": "1479939611528",
+      "signature": "xMJQ5ok8VZBgns2ivtUyYZo8wsweHSYms4TEsLMnwJachQBnxAXxH31rSB6ThT2MrQEjj9TQFWVRPkVRWJYpxr9"
+    },
+    {
+      "utc": "2026-12-22T23:26:40.000Z",
+      "slot": 484782015,
+      "action": "Buyback",
+      "amountRaw": "16377743894",
+      "signature": "2LuzvaGWPXf7cbh6Njtfe5JUDQuuYbVmVabr5ZYWt97hM8QuMGrqkgignTyaHMGev3mn3P3khgrn2swgAobGdRpo"
+    },
+    {
+      "utc": "2026-12-22T23:26:37.000Z",
+      "slot": 484782000,
+      "action": "Buyback",
+      "amountRaw": "74526723312",
+      "signature": "5KnDuFwAdQ4pwky6F4AZ2vsGzu4jjK3tsfdxxgMJKN1VUrKbTjnkinhuj3jrMn7AK5LDGFEqEm1Qj5nJKLukj6uF"
+    },
+    {
+      "utc": "2026-12-22T23:26:34.000Z",
+      "slot": 484781989,
+      "action": "Buyback",
+      "amountRaw": "262114387264",
+      "signature": "41hKZ8XBLdqngbNNNUdaqytbuC7S7tUPvP3w47oo7sBk6VPwbKjzVydf3sLXxwLj3yweCKHqinrLjpRZ4Y1aoAFJ"
+    },
+    {
+      "utc": "2026-12-22T22:47:16.000Z",
+      "slot": 484771113,
+      "action": "Buyback",
+      "amountRaw": "37880004740",
+      "signature": "2Y1FV94owronUpnCn6UHwKhDUVTBo99RZWTnALsT3a1maTQcNYCF8HAQPDCDpKZYnHc256ZPmjNKA3T3ZnLj6975"
+    },
+    {
+      "utc": "2026-12-22T22:47:13.000Z",
+      "slot": 484771100,
+      "action": "Buyback",
+      "amountRaw": "133268840963",
+      "signature": "ActmiNCzxYPKyoA21zot3MmFPwhoRCVzgiEGqqpLGXohEnsV1mwcfnVQyYQCVWdVCvSZmTgnBgKDwn2CD3M3uBY"
+    },
+    {
+      "utc": "2026-12-22T21:48:36.000Z",
+      "slot": 484754838,
+      "action": "Buyback",
+      "amountRaw": "14315502811",
+      "signature": "5YNhbJceXDp1muzrvJg59CxhxuJjy3g31GVgvAn3eUBCa9MEziMby9L7E9xtG9ize27tC7bDZVDe1nTkYAecmotR"
+    },
+    {
+      "utc": "2026-12-22T21:48:33.000Z",
+      "slot": 484754824,
+      "action": "Buyback",
+      "amountRaw": "6841816998",
+      "signature": "TLqLqRiuQ71A7R9AvHeAFL3Ye1me1Y3NM7s7o66oZfcz1UXikouvJAWaomeHERsDHkiQmPfDvxoFqDFhyWmL7dn"
+    },
+    {
+      "utc": "2026-12-22T21:48:32.000Z",
+      "slot": 484754819,
+      "action": "Buyback",
+      "amountRaw": "6842531758",
+      "signature": "54pX9n1oFqNR7xiKpHN2XWAuQUw9gKGDhLiBMLGMLXqzaP2hnQrHjXHR7kxXeihJXjcp2Fj6rxZCBKzFR8ttuuWz"
+    },
+    {
+      "utc": "2026-12-22T21:42:58.000Z",
+      "slot": 484753267,
+      "action": "Buyback",
+      "amountRaw": "25812031034",
+      "signature": "38gS5vHz3RHBChbdPCBQcbo568Ug6EaedhwyWGSUiMhcLyhQPWLcK2sRa1ETgJAsZDFkpAyiy1dudyRpZ9unVnTU"
+    },
+    {
+      "utc": "2026-12-22T21:42:38.000Z",
+      "slot": 484753173,
+      "action": "Buyback",
+      "amountRaw": "7471346703",
+      "signature": "1RhRsTUCn2BqJNHmEEcqeFBzX65D8cwd8A1nEy6v5wUyyyTSE5J4qV9esCkgcBxMoo611iKzsmkGZTsbpxvK4ZZ"
+    },
+    {
+      "utc": "2026-12-22T21:41:41.000Z",
+      "slot": 484752908,
+      "action": "Buyback",
+      "amountRaw": "30789886973",
+      "signature": "wKGJU7pv7DwwniURx7pggjy5v9RWSUMiPy8He2K3quDKsQGE1ArS7oCroVZJeEbWEigkPfBfxVMsSEX71RMhuvz"
+    },
+    {
+      "utc": "2026-12-22T21:41:29.000Z",
+      "slot": 484752855,
+      "action": "Buyback",
+      "amountRaw": "3740583501",
+      "signature": "61q7WGET3E78zapqwemgUxi9edgsHkoTzt5DRCAUcn3pctpceKAME7CdUo4mziK17F6VWgsGPJehRMtFWs5ieHc9"
+    },
+    {
+      "utc": "2026-12-22T21:33:51.000Z",
+      "slot": 484750729,
+      "action": "Buyback",
+      "amountRaw": "14430104853",
+      "signature": "tGkoArSt3TgyX5Cb3FW6v4i6EGgT7hhudWjfwZmU879hoxBKzLqwuYjQJKdTxvWaNd9FwVXgcY9ybSFueTtmUxo"
+    },
+    {
+      "utc": "2026-12-22T21:30:34.000Z",
+      "slot": 484749827,
+      "action": "Buyback",
+      "amountRaw": "55426651387",
+      "signature": "NeB2Krtqip7tCFqEGn2EoeCf7G6LakEGRb4SwEtCWWA9hC4bRjyTRjgvV8rfk55edx7CcAXfdpYQcX8XYPPkz7B"
+    },
+    {
+      "utc": "2026-12-22T21:30:27.000Z",
+      "slot": 484749796,
+      "action": "Buyback",
+      "amountRaw": "208544821009",
+      "signature": "5y78y6Rdks54NQpQbCqbds5jTCS1iBHD2LATk2BN74QPeZTTyUoqMEZZ7XXh77hmU4wvApCyoHc7yHkCHj4F2oUF"
+    },
+    {
+      "utc": "2026-12-22T21:30:25.000Z",
+      "slot": 484749784,
+      "action": "Buyback",
+      "amountRaw": "14661793290",
+      "signature": "3r7zEMHHSTeAGnoBRoyVm7wVJQUf6Fn6ZanzCVFhopBdvGAfpy1K7J7BFpNsEqRj4LB8ZZJJGaPeMKu7tpUpUSQC"
+    },
+    {
+      "utc": "2026-12-22T21:08:24.000Z",
+      "slot": 484743703,
+      "action": "Buyback",
+      "amountRaw": "9694569118",
+      "signature": "3pZjKUvDTFthSJEpstaZo5yTgHytwz4kvDdGKV6Sp94GCv7DLpps4AH2yhiFYRA23M18HctAZ4Nw44jUh7xdn4GC"
+    },
+    {
+      "utc": "2026-12-22T21:00:44.000Z",
+      "slot": 484741591,
+      "action": "Buyback",
+      "amountRaw": "36638719213",
+      "signature": "4UdemYmpSJd3FVLEb3zYRSdA3Kg6YFsNLU57Udb5p3Ny6emZnfKYki87N4ih6qK17Fh9UEQr84NVXEwHCqN4GvG1"
+    },
+    {
+      "utc": "2026-12-22T21:00:39.000Z",
+      "slot": 484741568,
+      "action": "Buyback",
+      "amountRaw": "153038463143",
+      "signature": "BWk6NGLTxYvHMPiNMnLQGdBSjbcp9FXvsWzNnQEnr41nt2W7CoykFSzwwSrfTfdRhPEqJdygS1DgDufyh8vTuku"
+    },
+    {
+      "utc": "2026-12-22T21:00:37.000Z",
+      "slot": 484741558,
+      "action": "Buyback",
+      "amountRaw": "5396026692",
+      "signature": "4VSdfPMF7T71HdRunM1RJZiQXHCcbsbBddCD8iPT9Lp1DjWFhvkZuqYZxsrVYLCKkexGFd5HQwAdUVKonhozNCLT"
+    },
+    {
+      "utc": "2026-12-22T20:47:33.000Z",
+      "slot": 484737969,
+      "action": "Buyback",
+      "amountRaw": "27185531461",
+      "signature": "3jRMh8rNHBRTrExKNJiS523RWXQvoPxfQmZqWzWeFwj1uoWFyxa3BsDKFKEPG8QENrVZ5ZEgqvhCD3ULFwjw8ygU"
+    },
+    {
+      "utc": "2026-12-22T20:47:30.000Z",
+      "slot": 484737957,
+      "action": "Buyback",
+      "amountRaw": "96897277061",
+      "signature": "ch6rTNZS3Ssas8p5Cb6YmMomkGoE4tTkhM9wzwQNz7VfzQeAVARXSgJXFwuFoF5Q4yehZ4uwknSwRf6kYZfWGHj"
+    },
+    {
+      "utc": "2026-12-22T20:42:11.000Z",
+      "slot": 484736475,
+      "action": "Buyback",
+      "amountRaw": "16362643988",
+      "signature": "5csq2b3tcPNHqpWBWnZSFDCCFjwTgNRpRd7WURu5KvDv6u11nwBKTyfnxgLY36LCHZzG6R777ukGA3Gu9qF6GuUq"
+    },
+    {
+      "utc": "2026-12-22T20:42:08.000Z",
+      "slot": 484736464,
+      "action": "Buyback",
+      "amountRaw": "60007338520",
+      "signature": "3QTq3rHw7eXe7vMdjM4pbJQsKHZruoxfEw5mFRvWD788tXR5CkGvxreMZa9o5R8fjpGD3GsH8oJnxpTkGBLZitaU"
+    },
+    {
+      "utc": "2026-12-22T20:42:05.000Z",
+      "slot": 484736448,
+      "action": "Buyback",
+      "amountRaw": "21175373510",
+      "signature": "27HYsEhKtyAgQLT7nNV5Y2nuB5K3zVyRXdLUPULt4nr5GDkNSMnGRZDgkYNp9nAxCsWmLiHgMqR6bFqCc86NvJCt"
+    },
+    {
+      "utc": "2026-12-22T20:27:34.000Z",
+      "slot": 484732439,
+      "action": "Buyback",
+      "amountRaw": "76614514370",
+      "signature": "42RJAdwHoixKDi7evXmP7YiAkrXD4Huw8ZZpb4KGbAic6CyWTktxzoEKCfCLHj14ydcKMJ9UmcHy5pke1ZnQCa1a"
+    },
+    {
+      "utc": "2026-12-22T20:27:32.000Z",
+      "slot": 484732429,
+      "action": "Buyback",
+      "amountRaw": "2734288384",
+      "signature": "5MxqE53pJQ3e8D5kygUZ3CtVKRwcaMx6ouDaUPxJ4Ab2y9VwZKmgLQhPuJ5vwzR2xRVLfxNTJzjRQSKmnEz8PG8P"
+    },
+    {
+      "utc": "2026-12-22T20:03:29.000Z",
+      "slot": 484725768,
+      "action": "Buyback",
+      "amountRaw": "10657868519",
+      "signature": "2ZpkP5d1qXRxiiegzCHCdpgYNq2tSuQmwCwT9w2J5SpprMXUfcEMhiBS1Z2LUKf35mBQpkMTgNxDV8UtUupuM9jd"
+    },
+    {
+      "utc": "2026-12-22T20:03:09.000Z",
+      "slot": 484725673,
+      "action": "Buyback",
+      "amountRaw": "40713418286",
+      "signature": "5pLthUqfJPYQecDrnSrFrg1S7gmJEqwyN2TjXo7iqNRoApDTh8vLV2CCtwiwBXHPi1WLQAezB7wyZkATGNucLLkw"
+    },
+    {
+      "utc": "2026-12-22T20:03:06.000Z",
+      "slot": 484725661,
+      "action": "Buyback",
+      "amountRaw": "153142017490",
+      "signature": "3KczZL6s4fChrpxYwzLoDAPrdUXcxbkXwQj7VpU3PxEL4Nsw8Q3M6jVDx389nKexJky2XJniiz8cYVwQ62ZvSf8X"
+    },
+    {
+      "utc": "2026-12-22T19:35:26.000Z",
+      "slot": 484718010,
+      "action": "Buyback",
+      "amountRaw": "46534214828",
+      "signature": "5QcL1DakXo6DDHAJ45Gpfsw9ewXXCuyRkcUM5uAjN3pvYVz5VQyctqHKp1V2PAGgD5eSBqyneRPUmgzoK941moX4"
+    },
+    {
+      "utc": "2026-12-22T19:29:13.000Z",
+      "slot": 484716285,
+      "action": "Buyback",
+      "amountRaw": "31306489010",
+      "signature": "FJr5K1UG7MKRkc8zDiJ7poAc8F4Lp6gMh4DRv4QPbm9ZBu8W8HhyvgJPTnUaPbtrQmhQZfKgZxKjh9SGsD4eYhk"
+    },
+    {
+      "utc": "2026-12-22T19:29:09.000Z",
+      "slot": 484716268,
+      "action": "Buyback",
+      "amountRaw": "117379318807",
+      "signature": "3QtC8YuacnyFjuyhRvmCp2Nhx6UdXuWqvYmLgRjzAoivVqrdTn2a6UsmpU4PcxTpo7gZJ4UrYqHLZ5G4asZYa7A9"
+    },
+    {
+      "utc": "2026-12-22T19:29:04.000Z",
+      "slot": 484716247,
+      "action": "Buyback",
+      "amountRaw": "440747916881",
+      "signature": "357JciMzi4hxptP1z6dmfZQVmiCzbxQuGviYYfMxJa79A5dVjtxyPqgVWfuqP3S9WGAzqtxE7AcyCgoGy6ijJNNi"
+    },
+    {
+      "utc": "2026-12-22T18:50:43.000Z",
+      "slot": 484705658,
+      "action": "Buyback",
+      "amountRaw": "25068164000",
+      "signature": "2MDAYKEG3uNTEymFs3Z55u3aXFCGpSiN5QC6GHYWKDgRsNBRhWDxSzx8SGCwF4WxR7z9DqL5eZtcRQHGdE8v9nVq"
+    },
+    {
+      "utc": "2026-12-22T18:50:41.000Z",
+      "slot": 484705649,
+      "action": "Buyback",
+      "amountRaw": "94452533835",
+      "signature": "2vEfAkuxLMgwqHUekjFQwBjTJTyFd8b5Yu5i4PkhK7zkb6NpVexmfQaCK4M8MLsZeEkrhW4ygqcyXTWzTn3YPJk8"
+    },
+    {
+      "utc": "2026-12-22T18:42:32.000Z",
+      "slot": 484703392,
+      "action": "Buyback",
+      "amountRaw": "91331288949",
+      "signature": "qUbHvnMd78cQqg9SyWk9zpBYxmbVP54BTYVzDYBbeA9eE8wnEooCMcjJp5Y2XMp1ahTW937vTRye7TrqVrkLqv6"
+    },
+    {
+      "utc": "2026-12-22T18:42:28.000Z",
+      "slot": 484703375,
+      "action": "Buyback",
+      "amountRaw": "321133450302",
+      "signature": "wM6mtVvGJ9iFPzL1NS1oYo67E8CZKGmPDUscPDQwNqBAniEGqdHe8gGaZ8Nfmv9mYEF7kHHnM7y4jcwa7RfbTMf"
+    },
+    {
+      "utc": "2026-12-22T18:42:25.000Z",
+      "slot": 484703358,
+      "action": "Buyback",
+      "amountRaw": "11701430693",
+      "signature": "25AfzcHhQuoro4SFhA9MyqJUbctgfu17nAX5WBHC9wM9Xvwq9YgiBVKHtLZBBLdDSMQPuCgxQR76kwD23SE6KeUx"
+    },
+    {
+      "utc": "2026-12-22T18:24:00.000Z",
+      "slot": 484698267,
+      "action": "Buyback",
+      "amountRaw": "55674919956",
+      "signature": "5EDu7ZBjkdmpa5a7WdEEgyaha8sSJ7jS2BHVaQHoVv8EV4K2NdD7q9JFfAzZMpoJrx9myp3qjnGutrQQrspwr8Cd"
+    },
+    {
+      "utc": "2026-12-22T18:23:58.000Z",
+      "slot": 484698257,
+      "action": "Buyback",
+      "amountRaw": "231872001306",
+      "signature": "naLGRfueujVGR6WGTvunRHFTmXkokMwNxazgfgJnwsJBC6JgpTetLEDWUzx7abvnfwMazbnNUY83mZ8cxR5A4SB"
+    },
+    {
+      "utc": "2026-12-22T18:23:55.000Z",
+      "slot": 484698244,
+      "action": "Buyback",
+      "amountRaw": "13675371919",
+      "signature": "54MecSnrwErmdeMauxc2EjvXzpZ39tEup1njDnc2Fqm2YzVXurzjqdHjt9RZxxtPq2UWjki79mBEjxJd8DV9dyvA"
+    },
+    {
+      "utc": "2026-12-22T18:15:42.000Z",
+      "slot": 484695996,
+      "action": "Buyback",
+      "amountRaw": "65567529582",
+      "signature": "5oZ1XAJbKTCFqgenofe12eGMaeNCop8xyvb24esHYffmL23KYmCwRtE2PtxurFPxrcVv29tg7BKnkyjqchkvPAjZ"
+    },
+    {
+      "utc": "2026-12-22T18:15:39.000Z",
+      "slot": 484695984,
+      "action": "Buyback",
+      "amountRaw": "231822615079",
+      "signature": "3ACLJoo87P17tBMsoyF1wFVQ8W4wfY6jPxQvwacY4n7MbGLL72uV8bobG4Y7BfbXdEphUsaro4g5Uv5gYyUzvGWY"
+    },
+    {
+      "utc": "2026-12-22T18:15:36.000Z",
+      "slot": 484695971,
+      "action": "Buyback",
+      "amountRaw": "164890865756",
+      "signature": "5Nse8EjueSPyBLnh8VYNvP162pZJUvipaBL9YFE3TYoQ3NrxkfcJXeF3kdWvBNzSrQtYajqagEH4BH9X66zGrWgk"
+    },
+    {
+      "utc": "2026-12-22T17:38:27.000Z",
+      "slot": 484685681,
+      "action": "Buyback",
+      "amountRaw": "35423889188",
+      "signature": "5XYyNK3e1sooukoK4aYpbKSGPSxpMC2NgBVTuDMs5rY85uEmYevaZcbVhQft2vJEsJCW66ccavpwHnht7pTsF8D3"
+    },
+    {
+      "utc": "2026-12-22T17:38:20.000Z",
+      "slot": 484685646,
+      "action": "Buyback",
+      "amountRaw": "133396601564",
+      "signature": "YgqELq9TFmoTtL41xCrc5niXURZgJzzocVRbAjVxDSp6rnUegBv2CMSPVPZxEupcQ6jKSjd6Gdqgf3sgAKJQWUm"
+    },
+    {
+      "utc": "2026-12-22T17:34:45.000Z",
+      "slot": 484684658,
+      "action": "Buyback",
+      "amountRaw": "56554295174",
+      "signature": "5zbsLqQ62isy9adhpM6UXMTExpemWMnNtRiHkUhrEEBBkucCVxXRrqj89Zkg7Mxg83JiJ9SaV3daigWtrpXhqGgH"
+    },
+    {
+      "utc": "2026-12-22T17:32:33.000Z",
+      "slot": 484684048,
+      "action": "Buyback",
+      "amountRaw": "34541104362",
+      "signature": "4BJr81mgXXMcBjiwomyN5YDEnyBFraGkRpbtKrXERhUGuCBiqVuqWxQ191NntozUKNB84s2uVdxjDRQZ22p7oobt"
+    },
+    {
+      "utc": "2026-12-22T17:32:32.000Z",
+      "slot": 484684040,
+      "action": "Buyback",
+      "amountRaw": "121841767105",
+      "signature": "21uXqBpM9EaMM1FPM8dgCczBBDUtEGfniJhrgD5wVaGTEkgMiGxmqPXswQnkTgPwDkt9JaucqFCGomRviTm6QzW5"
+    },
+    {
+      "utc": "2026-12-22T17:24:17.000Z",
+      "slot": 484681751,
+      "action": "Buyback",
+      "amountRaw": "25187809101",
+      "signature": "3skCxk7sQANtLLxpVGbCJEdaq3rHQ64j3mVyRztvKBt6Vt7t91G6bXDUS3KHTspSasHE9efj6njbpBs731PFd5n9"
+    },
+    {
+      "utc": "2026-12-22T17:24:14.000Z",
+      "slot": 484681736,
+      "action": "Buyback",
+      "amountRaw": "88273570165",
+      "signature": "46RKdxwqNum99SMF9nteugGYm4XuNYkZRdHqdAejeSAfPEx3ArwP2wfJ3CgXtKooELiYDMTizniHFJiNLtqMUWUQ"
+    },
+    {
+      "utc": "2026-12-22T17:24:12.000Z",
+      "slot": 484681726,
+      "action": "Buyback",
+      "amountRaw": "11678254421",
+      "signature": "5MFrEtyvkYyquz92Nv5SNkrYfMuchNqco1ZuKGDYM8US8JGFPpKG2y4PnQQQb4mHoDpLXBVBJkQm7WfCabr9fZeQ"
+    },
+    {
+      "utc": "2026-12-22T17:23:13.000Z",
+      "slot": 484681453,
+      "action": "Buyback",
+      "amountRaw": "40745897239",
+      "signature": "2SECpLdhdZGyLiMAz3YZzLSEEDydmfWx4QxCnnazUZEjz4n4Nykw12L8dZTEoxzTXkarRJTUNoFrX6gqimtzvGMt"
+    },
+    {
+      "utc": "2026-12-22T17:23:10.000Z",
+      "slot": 484681442,
+      "action": "Buyback",
+      "amountRaw": "152520201744",
+      "signature": "41Bid8JRE2fad5P3wVkUg4KTcMQn4YozWBi8rLBkMki9XdjZYGW8MMsVYp753XZdccrUWbjZ3NYqySjKVxDj7uqE"
+    },
+    {
+      "utc": "2026-12-22T17:23:08.000Z",
+      "slot": 484681430,
+      "action": "Buyback",
+      "amountRaw": "16702797175",
+      "signature": "4oAU5BKvSrpGDyxBC8TQTEnf5iWusgLZpQKz45HP1LcZn6jUYYvwvLE2NeMACWnofvMihLTvS5epS4z92NgpTWkQ"
+    },
+    {
+      "utc": "2026-12-22T17:16:15.000Z",
+      "slot": 484679529,
+      "action": "Buyback",
+      "amountRaw": "78803842940",
+      "signature": "Jo4m5toPZW3mwKHp94j8FDUtAtRTB63mAvqvjCHdBfXhDAFqsX5FyNBnszc2NVZgttFHWxEZ6bwNNoGN8P1taZn"
+    },
+    {
+      "utc": "2026-12-22T17:16:12.000Z",
+      "slot": 484679515,
+      "action": "Buyback",
+      "amountRaw": "277519927772",
+      "signature": "xcLsNK1KpNCvw9WeSJ4nXPBkGbbg5KGy8trEYDtgYQhgVwCaNqP5HBHyRU8k4eMdMehPQh3af5vkdvn8rZjmFuF"
+    },
+    {
+      "utc": "2026-12-22T16:44:29.000Z",
+      "slot": 484670763,
+      "action": "Buyback",
+      "amountRaw": "6412142012",
+      "signature": "45GU1NSVNLvsc8zYSY3TougkWnCuoSo24sZCKvStEFuHYW3L4m5Q89vpFNrsD7GcTK9hWwJGrY5a2kD65UybPgdF"
+    },
+    {
+      "utc": "2026-12-22T16:44:23.000Z",
+      "slot": 484670739,
+      "action": "Buyback",
+      "amountRaw": "24954747163",
+      "signature": "4St9iiCwJ4h45jBcEofg4RYVC8AFGzsrgwQWViuVT2vDEeDGdZzqyRUcD2x4T9WevvtXckYsHjsFD15bbssautb"
+    },
+    {
+      "utc": "2026-12-22T16:44:20.000Z",
+      "slot": 484670724,
+      "action": "Buyback",
+      "amountRaw": "31836849535",
+      "signature": "4rsux8dJueJBpKSVbPDeFc3GMHNKJKr7nH825pkxkytyGd9sMpGPg2jZjaUiEbqRcVVmyNFPnZMHrvKCHaTRa3ab"
+    },
+    {
+      "utc": "2026-12-22T16:43:22.000Z",
+      "slot": 484670462,
+      "action": "Buyback",
+      "amountRaw": "66036217321",
+      "signature": "3R2RdkPaKgpbTL6oX7JqPFxA19dsihz7uETdqf7uo3DpBU349K8GgZw7PcX17pUMq3XreX3NE5yscBe3AMqoz6cZ"
+    },
+    {
+      "utc": "2026-12-22T16:43:20.000Z",
+      "slot": 484670454,
+      "action": "Buyback",
+      "amountRaw": "66115715176",
+      "signature": "34BeFTrRz2MmVJYY5ntrso8G9zb3UqS2nURoYCzg85dB8t7yAftJ2pKe4qAFZ1UcVv5nvmEsr2pjEC4eLfHBkJFU"
+    },
+    {
+      "utc": "2026-12-22T16:43:19.000Z",
+      "slot": 484670447,
+      "action": "Buyback",
+      "amountRaw": "66195356720",
+      "signature": "2GHPRv5mUpNokVhJHc64ykVGpJbYAKpBS5HG8j2Frj5WPheaAQVfFWXkbz2vUfUK7MacQoLofGHNiWwRAW1oLDSR"
+    },
+    {
+      "utc": "2026-12-22T16:21:59.000Z",
+      "slot": 484664562,
+      "action": "Buyback",
+      "amountRaw": "80551373278",
+      "signature": "5xgg9TdMP2p8ijDEjs1XacW6axHmueVFZa2vwwMrY8dwDhfPYWc5sTELRQMg7GPy1Bs64bE93rQjc5XN9giewhQP"
+    },
+    {
+      "utc": "2026-12-22T16:12:55.000Z",
+      "slot": 484662045,
+      "action": "Buyback",
+      "amountRaw": "390288986266",
+      "signature": "4uwTQcbj3N73CVhLJB6PEYDyrYiTy6BNrU3aBJCdMXnhXo3qSm8CBb1VDciRvGsJahngK1Zsu5nJmM1jgxXLmmST"
+    },
+    {
+      "utc": "2026-12-22T15:55:59.000Z",
+      "slot": 484657362,
+      "action": "Buyback",
+      "amountRaw": "91789880616",
+      "signature": "3SxfaFViXfmcLr2TQT2ShYpR9raedViVVZhR753LqwWdTkQTc3xTWxvCYfAoN5C8JuqX3VXpLh43bjKiydBtUp8s"
+    },
+    {
+      "utc": "2026-12-22T15:55:58.000Z",
+      "slot": 484657357,
+      "action": "Buyback",
+      "amountRaw": "91920280100",
+      "signature": "4QXFRRqUHaaYhzSQUVMohto8nApcGAB5F65VyBygRkwqSSrJSkbV7fhsNFLoa8QHvxCAKC2SoUVMYATD2rZyjynj"
+    },
+    {
+      "utc": "2026-12-22T15:55:56.000Z",
+      "slot": 484657351,
+      "action": "Buyback",
+      "amountRaw": "92050957749",
+      "signature": "5QwoKDaa4YVftm6hQ2zQZZRrKY2Re5gJLgUSFPDyUZk65Ck98L9VCSG7xnxjJYDR8XHsaD634iQEpeGPV6ciegYA"
+    },
+    {
+      "utc": "2026-12-22T15:55:55.000Z",
+      "slot": 484657342,
+      "action": "Buyback",
+      "amountRaw": "92181914355",
+      "signature": "2nprJqYvjo73jbHm6whtS5PDvftTPVdQL2nX7v46hH6mhbGCeDq2Q72kWcLnE9DTtVzxs21pZoyiCGTEcvrYNPiE"
+    },
+    {
+      "utc": "2026-12-22T15:27:02.000Z",
+      "slot": 484649377,
+      "action": "Buyback",
+      "amountRaw": "113139869943",
+      "signature": "2ybzHuRW7M6aBjsG5iY6udARdSkXAPqzHuucr7h464WrQEdEsWmAE7Z8MN7Eq2i7ihSGvhSYDd1n8wEV9wSenY1p"
+    },
+    {
+      "utc": "2026-12-22T15:25:52.000Z",
+      "slot": 484649050,
+      "action": "Buyback",
+      "amountRaw": "113939010964",
+      "signature": "4Qv87yxLsyfJKH38LioPE1EkXxbMNxFyqes1vjeYKUFq8Z55SQ69NvcUV98QtDHRoDDzeZihR9mMMAamFoHiNzWW"
+    },
+    {
+      "utc": "2026-12-22T15:25:46.000Z",
+      "slot": 484649020,
+      "action": "Buyback",
+      "amountRaw": "1149364571656",
+      "signature": "5PzCSTZnNhaoJtSRg9aDxcG5FgdavRN49UY52SDnVrMrGf1z3vhB3McUUTb13kA6DQnhmTPZLBWv68KADo4FzETn"
+    },
+    {
+      "utc": "2026-12-22T13:11:05.000Z",
+      "slot": 484611751,
+      "action": "Buyback",
+      "amountRaw": "186556853107",
+      "signature": "3rMxUxgcFWm4WLqEc2eEsWke7tFSNFoQQnZ6MAqPLsVk8H179JeMEM2QKb9wq4FrgZZ8H7nYE3uYaTLLV9Z9Rs4F"
+    },
+    {
+      "utc": "2026-12-22T13:11:03.000Z",
+      "slot": 484611744,
+      "action": "Buyback",
+      "amountRaw": "186935380611",
+      "signature": "4H8NzMoFyJbzSFQwV8XVnaW33P8mpuA2nAixkKzwrn6YypsVYtHkodudqpPqDt6dpKidvQscHsv94FS9zEWazvbB"
+    },
+    {
+      "utc": "2026-12-22T13:11:01.000Z",
+      "slot": 484611731,
+      "action": "Buyback",
+      "amountRaw": "940399207652",
+      "signature": "2FBCm4Dr1UoX1Q15CbXw9arb54XfLbrF6u7GtLsdqzrwhiL7Heqv3yHc3VHCTdyiZtdX132kCrDvLNComMEyauky"
+    },
+    {
+      "utc": "2026-12-22T13:10:57.000Z",
+      "slot": 484611718,
+      "action": "Buyback",
+      "amountRaw": "1928487022168",
+      "signature": "4PvpL94Hi2M8FuykyyAW8zqNdj3MpjCf62W2sFWF6AWhdGzEiecwUt16iciu7RLn1LRC8skB8wH7RHtVEFLvA7eu"
+    },
+    {
+      "utc": "2026-12-22T13:10:54.000Z",
+      "slot": 484611705,
+      "action": "Buyback",
+      "amountRaw": "2025080132524",
+      "signature": "3GBNgqtsoUFm3rHeVUwFTyR9RfpApbn83vzdp4PkyhPRCfPn6QqoAjWUoJ8RxTD84MC5c8yUC4GLc1sTSxGZ6eLS"
+    },
+    {
+      "utc": "2026-12-22T05:23:49.000Z",
+      "slot": 484482271,
+      "action": "Burn",
+      "amountRaw": "9173471585718",
+      "signature": "3pwJJ1bWKAnhfBDcp9ZnFMjfevSNobUTV3orpa5qxheTjJbh33VESg1trYh5rW7RFNh729jXFowesjCrQzxP5ZLS"
+    },
+    {
+      "utc": "2026-12-22T05:23:31.000Z",
+      "slot": 484482189,
+      "action": "Buyback",
+      "amountRaw": "84652037528",
+      "signature": "4qHsuKKdZCBY5D3bWqAk6ixkQqzGzSkrHLcmHYmnFfXtD28iwBkurBpbBWaXPCQjmstX2dhdYTn1jYJCbaH9gbLK"
+    },
+    {
+      "utc": "2026-12-22T05:22:38.000Z",
+      "slot": 484481944,
+      "action": "Buyback",
+      "amountRaw": "86069011504",
+      "signature": "5Urwo3yHiCFKf82Wsy3Hywupa7azt7QktziinPLPHYDwo1tSz49382KBGR4aWGvj4fPEJYavLXjVpQQgy9c4xucU"
+    },
+    {
+      "utc": "2026-12-22T05:22:29.000Z",
+      "slot": 484481902,
+      "action": "Buyback",
+      "amountRaw": "1739205963217",
+      "signature": "3CefJ12Vc1RWNCR71H19e4qFWnDkpwZVYbpYW6tSm22rbJd4cZxXaW6CBMSvRDPHCFizYiaziw4e92TDaFeRSAnB"
+    },
+    {
+      "utc": "2026-12-22T05:22:26.000Z",
+      "slot": 484481888,
+      "action": "Buyback",
+      "amountRaw": "1773821623402",
+      "signature": "3Ffjq4Kx5TXLdWr2hZaDKNsMs7F7Y61ScudsZ2kGShzMSfZDCawFuWozM7Bxzp4p4oP1dMtnLXbD4rkWhbHKahxh"
+    },
+    {
+      "utc": "2026-12-22T05:22:24.000Z",
+      "slot": 484481879,
+      "action": "Buyback",
+      "amountRaw": "1781234369007",
+      "signature": "5FNze5aMKy6exFK5vyYhZrscX9ESexkUNk8RzmxZf37V4a7oV4fgxVka4pWacg5CfxgSWgaYtHepGxiMD9kdDdTG"
+    },
+    {
+      "utc": "2026-12-22T05:22:21.000Z",
+      "slot": 484481864,
+      "action": "Buyback",
+      "amountRaw": "1835471130821",
+      "signature": "4urx1ip68Ha9cVeB3a3YheFJcrLLMvkyFCXcaPj5JmJN28nnCjpkG1T6JSbWSMKPKocC3k4DT3cUsLG6YfrZ5NDP"
+    },
+    {
+      "utc": "2026-12-22T05:22:17.000Z",
+      "slot": 484481848,
+      "action": "Buyback",
+      "amountRaw": "1873017450239",
+      "signature": "fXzmh7LXibVNgDgw1WUzPvM1EZgyryiVBBTodypctyTpKCng3sFby3uwm1skbh4D3cRrzkuuRmVTJTmyJ8uWbkP"
+    },
+    {
+      "utc": "2026-12-22T02:25:00.000Z",
+      "slot": 484432613,
+      "action": "Buyback",
+      "amountRaw": "585750118408",
+      "signature": "5yXgJtiB1cXX61mgjGbu9VbRwkaPuuVycDvDSDL872PFCSCui1t3qjBGdB4VDsxED3dPurJb2UrQJfSPbZXibEt5"
+    },
+    {
+      "utc": "2026-12-22T02:24:55.000Z",
+      "slot": 484432592,
+      "action": "Buyback",
+      "amountRaw": "609726914390",
+      "signature": "5zTYdnD1vxWzqNmRSNchTkq7fZMYxaVFvPSigqCt2JXeqUHR98fDzkrq3Bsn9Df9GEfa1knc8k9bgyhMYGoPKwKr"
+    },
+    {
+      "utc": "2026-12-22T02:24:52.000Z",
+      "slot": 484432580,
+      "action": "Buyback",
+      "amountRaw": "3082674415201",
+      "signature": "3RT5TXGWY2U3x2KnaPx2iao269fc3ymp4HAunKArNLaPjK5ZZzmvDwexp878jRydPTF6Y4ybHj7d1p4WJj7cuSr"
+    },
+    {
+      "utc": "2026-12-22T02:09:53.000Z",
+      "slot": 484428418,
+      "action": "Buyback",
+      "amountRaw": "154677280548",
+      "signature": "ZXvBBpz9gHsFW7SwQMtHrtNu9CPLRzsJbasiyHMeV6fxBogULfB21QLvGbprK37bTyB5nnpgpvyUACqDn2kBrP1"
+    },
+    {
+      "utc": "2026-12-22T00:35:48.000Z",
+      "slot": 484402400,
+      "action": "Buyback",
+      "amountRaw": "84844546739",
+      "signature": "jEhwuYSPDhQZbYLWqzCyJfL1yo3Sw8YMZ6LRcUz3vMUz4PV7sEKeQhq7tj9EJ3B12Nf86jJsXDbRmufaLKtBhUJ"
+    },
+    {
+      "utc": "2026-12-22T00:16:30.000Z",
+      "slot": 484397051,
+      "action": "Burn",
+      "amountRaw": "7321958536666",
+      "signature": "5pdxp98i4vh5WLTRWySRcBySfYdEDXcKxuUCjh5GSaBKj68FeadnytNvN1zuxEwqE6Z1SgtCiReE7zSKwxSjtdXo"
+    },
+    {
+      "utc": "2026-12-22T00:16:25.000Z",
+      "slot": 484397027,
+      "action": "Buyback",
+      "amountRaw": "2354918538108",
+      "signature": "3fV572xxkzThXcoEYGd7uaPkPjaddPsN1pjbpJqT5MmB6PKrkiAtMmhi2gqt5JLoTGd5J6YfF97emXZVCpUsmgZt"
+    },
+    {
+      "utc": "2026-12-22T00:16:22.000Z",
+      "slot": 484397012,
+      "action": "Buyback",
+      "amountRaw": "4967039998558",
+      "signature": "52AFistQyY4GXc4aaM7t1Q7xbqJUCuTEfLhMtR8kRZuc88s3fKRq3xoavQtmSLk7NYazCRQVxZPXuDySQiJTiEu3"
+    },
+    {
+      "utc": "2026-12-22T00:11:51.000Z",
+      "slot": 484395762,
+      "action": "Burn",
+      "amountRaw": "11666956848386",
+      "signature": "4L29QjotUGUdDJd163rX53puTDVfFwq8C3Ki42rEjebANd6BhUYfmAZDDBYfuQokFafz2A98dtekN8ke5Ld66iz5"
+    },
+    {
+      "utc": "2026-12-22T00:11:47.000Z",
+      "slot": 484395743,
+      "action": "Buyback",
+      "amountRaw": "3444769792821",
+      "signature": "HkuUMg5mWPeb7ALu61CnTEH8wSp2ZEhEbCKLkNhZikzwJVvbdeZdEQuQ7G1QjUjeQuWuy3zQFH11SfPGDtFQRuE"
+    },
+    {
+      "utc": "2026-12-22T00:11:44.000Z",
+      "slot": 484395733,
+      "action": "Buyback",
+      "amountRaw": "3678820589666",
+      "signature": "3JJQnoeUgYuNYtxRg2t28ep8Ns4KwH62ymXkhUVJmC9csFCxfH2U6y2W5aD5LPGgWvYhdWDzkpnJ6uVWzToieJW2"
+    },
+    {
+      "utc": "2026-12-22T00:11:41.000Z",
+      "slot": 484395720,
+      "action": "Buyback",
+      "amountRaw": "4066326372964",
+      "signature": "4iVFggAtQwoC3ibNsNDNz6eXfAg7xLyV3TjJcbk4cs4CVQi7dEeLi7LCbLY1YmzT3WeTT9sm1iuZv9JLkeKTUVhq"
+    },
+    {
+      "utc": "2026-12-21T23:03:46.000Z",
+      "slot": 484376920,
+      "action": "Buyback",
+      "amountRaw": "477040092935",
+      "signature": "2vprsCwq261idy6LrvtGsSXMAh14UA51EjSftjuswuWkG8rUNxnScvPJg21i7PExdWMYS18gXtx6RDbzyBvEwGJp"
+    },
+    {
+      "utc": "2026-12-21T22:40:07.000Z",
+      "slot": 484370368,
+      "action": "Burn",
+      "amountRaw": "4933969675620",
+      "signature": "5Tkfh7hy1tcdFxDVJ4rYCWS2XFMQnHbWk2TQBsMFBK7L7vVhAWy6RhNmkCmzKfp2pP8vbNvpwqR1EMCC6sgRQ83a"
+    },
+    {
+      "utc": "2026-12-21T22:40:01.000Z",
+      "slot": 484370339,
+      "action": "Buyback",
+      "amountRaw": "2390791651356",
+      "signature": "3uvFtxf4Rq6QtimHmdkfY1UDwzzGhVB2CcGgKVHGwChkLYJwn9XfBjKiNfmCuNPKnP1v5p5s87EVVA1zduPUyMm9"
+    },
+    {
+      "utc": "2026-12-21T22:39:55.000Z",
+      "slot": 484370315,
+      "action": "Buyback",
+      "amountRaw": "2543178024264",
+      "signature": "5sEDPFUrcfXJdif1zE3hKa4ZSUcrCpHEdZryoMpXBfGNjravmEL7dpjFKcugVDZD2s6L2Kb3pSZum9gaiNb2M9fa"
+    },
+    {
+      "utc": "2026-12-21T22:19:29.000Z",
+      "slot": 484364646,
+      "action": "Burn",
+      "amountRaw": "90000000000000",
+      "signature": "3fVeBr6WNmu74qCJiTYYybiVwqJm3hAsd4DVBFq2N6FfJdk8ikLjRDBsKAzQJu6bqCvjPMKwSuFXmX7bhneqVHqZ"
+    }
+  ]
+}
