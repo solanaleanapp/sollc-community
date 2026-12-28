@@ -11,6 +11,22 @@ function mock(replies) {
   })
 }
 const identity = ['getGenesisHash', genesis]
+test('rejects a valid-looking slot with a mismatched response ID', async () => {
+  const client=observer(async (_, {body})=>{
+    const {id,method}=JSON.parse(body)
+    return Response.json(method==='getGenesisHash' ? {id,result:genesis} : {id:id+1,result:42})
+  })
+  await assert.rejects(client.snapshot(), /getSlot failed/)
+})
+test('a timed-out slot request never returns a snapshot', async () => {
+  const client=observer(async (_, {body,signal})=>{
+    const {id,method}=JSON.parse(body)
+    if(method==='getGenesisHash')return Response.json({id,result:genesis})
+    assert.ok(signal instanceof AbortSignal)
+    throw new DOMException('The operation timed out','TimeoutError')
+  })
+  await assert.rejects(client.snapshot(), {name:'TimeoutError'})
+})
 const block = ['getBlock', {blockhash:'B', parentSlot:8, previousBlockhash:'A'}, 11]
 test('accepts a gap between blocks', async () => {
   const client = mock([identity, ['getSlot',11],block,['getBlock',{blockhash:'A'},8]])
