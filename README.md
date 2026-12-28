@@ -30,7 +30,15 @@ console.log(result.parentSlot, result.parentHash)
 
 Both methods verify the configured genesis hash before reading blocks. This is a consistency check within one RPC endpoint. It cannot independently establish consensus, finality or operator independence.
 
+### Follow five parent links
+
+Run `node history.mjs` to start at the finalized tip, or `node history.mjs 3782190` for a specific historical slot if available. Each call to checkParent follows the block's parentSlot, so a gap in slot numbers is allowed. The example checks that the parent in one pair is still the same block when it is read again as the next child. A missing block, inconsistent hash or HTTP error stops the run. Requests are spaced 1.1 seconds apart to reduce bursts.
+
+For an independent implementation using the same RPC, run `node bin/sollc-observer.mjs --history 5 --slot 3782190 --json` in the Mainnet Observer repository. Match the pairs by slot, not array position. The two programs print the records in opposite directions.
+
 ## Reproduce the SOLLC record
+
+Run `node daily.mjs` for UTC day, buyback amount and burn amount in CSV. Zeroes indicate no matching receipts for that day in the dataset. The offline tests reconcile both columns against `node totals.mjs` without floating-point arithmetic.
 
 This dataset describes the SOLLC **token on Solana**, on a different ledger from the SDK examples. Read [the dashboard](https://solanalean.app/transparency) for the exact scope. Run `node totals.mjs` to add integer amounts locally. Each record links to https://solscan.io/tx/ followed by the full signature.
 
